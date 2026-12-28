@@ -1,0 +1,15 @@
+Email BCC -- changelog
+
+v1.0.0  2026-12-28
+  First version.
+  - Sends a blind copy of the store's outgoing emails to one or more
+    addresses, on Zen Cart 2.0.0 through 3.0.0, with no core file changed.
+  - A switch for each kind of email: order confirmations, order status
+    updates, welcome emails, admin Send Email, gift certificates and
+    coupons, and emails from other plugins.
+  - Zen Cart's password and login emails, and any email with a password
+    reset or account activation link, are never copied.
+  - A limit on copies when one email goes to many customers; newsletters
+    and product notifications are never copied.
+  - Copies pause, with a notice in the admin, when the mail server refuses
+    the copy address three times in a row.
